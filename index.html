@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>তথ্যের আলোয় সত্য | Bangladesh Political Fact Verification</title>
+    <meta name="description" content="Evidence-based documentation platform clarifying allegations related to Bangladesh Nationalist Party (BNP).">
+    
+    <!-- Tailwind CSS & DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': {
+                            50: '#FEE7E8',
+                            100: '#FCC9CC',
+                            200: '#F9A3A8',
+                            300: '#F47D84',
+                            400: '#EF5760',
+                            500: '#E30B17',
+                            600: '#C50A14',
+                            700: '#A70811',
+                            800: '#89070E',
+                            900: '#6B050B',
+                        },
+                        'secondary': {
+                            50: '#E6F5EF',
+                            100: '#C0E6D7',
+                            200: '#96D6BD',
+                            300: '#6CC6A3',
+                            400: '#42B689',
+                            500: '#00875A',
+                            600: '#00764E',
+                            700: '#006542',
+                            800: '#005436',
+                            900: '#00432A',
+                        },
+                        'accent': {
+                            300: '#FFE066',
+                            400: '#FFD633',
+                            500: '#FFD700',
+                            600: '#E6C200',
+                            700: '#CCAC00',
+                        },
+                        'dark': {
+                            700: '#2D2D2D',
+                            800: '#1A1A1A',
+                            900: '#0D0D0D',
+                        }
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'Noto Sans Bengali', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.3s ease-out',
+                        'pulse-subtle': 'pulseSubtle 2s infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(10px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        pulseSubtle: {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0.8' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom Styles for Bangla Typography */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', 'Noto Sans Bengali', system-ui, sans-serif;
+            line-height: 1.6;
+        }
+        
+        .bangla {
+            font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+        }
+        
+        /* Smooth transitions */
+        .transition-all {
+            transition-property: all;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 300ms;
+        }
+        
+        /* Card hover effect */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: #c1c1c1;
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-dark-800">
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm animate-fade-in">
+        <div class="navbar max-w-7xl mx-auto px-4">
+            <div class="navbar-start">
+                <!-- Mobile hamburger menu -->
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-50 mt-3 w-52 p-2 shadow">
+                        <li><a href="#home">হোম</a></li>
+                        <li><a href="#allegations">অভিযোগ</a></li>
+                        <li><a href="#evidence">প্রমাণ</a></li>
+                        <li><a href="#media">মিডিয়া</a></li>
+                        <li><a href="#references">তথ্যসূত্র</a></li>
+                        <li><a href="#about">পরিচিতি</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Logo -->
+                <a href="#home" class="btn btn-ghost text-xl bangla flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-full bg-primary-500 flex items-center justify-center">
+                        <span class="text-white font-bold">স</span>
+                    </div>
+                    <span class="font-bold text-primary-700">তথ্যের আলোয় সত্য</span>
+                </a>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 bangla font-medium">
+                    <li><a href="#home" class="hover:text-primary-600 transition-colors">হোম</a></li>
+                    <li><a href="#allegations" class="hover:text-primary-600 transition-colors">অভিযোগ</a></li>
+                    <li><a href="#evidence" class="hover:text-primary-600 transition-colors">প্রমাণ</a></li>
+                    <li><a href="#media" class="hover:text-primary-600 transition-colors">মিডিয়া</a></li>
+                    <li><a href="#references" class="hover:text-primary-600 transition-colors">তথ্যসূত্র</a></li>
+                    <li><a href="#about" class="hover:text-primary-600 transition-colors">পরিচিতি</a></li>
+                </ul>
+            </div>
+            
+            <div class="navbar-end">
+                <button class="btn btn-primary text-white btn-sm md:btn-md bangla">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 md:h-5 md:w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                    <span class="hidden md:inline">অনুসন্ধান</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="py-12 md:py-20 px-4 bg-gradient-to-br from-primary-50 to-secondary-50 animate-fade-in">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-10">
+                    <div class="lg:w-1/2 animate-slide-up">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-dark-900 bangla leading-tight">
+                            তথ্যের আলোয় <span class="text-primary-600">সত্য</span>
+                        </h1>
+                        <p class="text-lg md:text-xl mb-8 text-dark-700 bangla">
+                            বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) সম্পর্কিত অভিযোগের স্বপক্ষে-বিপক্ষে দলিলভিত্তিক তথ্য উপস্থাপনের প্লাটফর্ম। 
+                            আমাদের লক্ষ্য প্রামাণিক দলিল, মিডিয়া কভারেজ ও সরকারি নথির আলোকে ঘটনার সত্যতা যাচাই করা।
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#allegations" class="btn btn-primary text-white btn-lg bangla gap-2 animate-pulse-subtle">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                </svg>
+                                অভিযোগ দেখুন
+                            </a>
+                            <a href="#evidence" class="btn btn-outline btn-secondary btn-lg bangla gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                                </svg>
+                                প্রমাণ যাচাই করুন
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <div class="card bg-white shadow-xl card-hover">
+                            <div class="card-body">
+                                <h3 class="card-title text-2xl bangla mb-4 text-secondary-700">আজকের বৈশিষ্ট্যপূর্ণ তথ্য</h3>
+                                <div class="space-y-4">
+                                    <div class="p-4 bg-secondary-50 rounded-lg border-l-4 border-secondary-500">
+                                        <h4 class="font-bold bangla mb-1">২০১৮ সালের নির্বাচন প্রসঙ্গ</h4>
+                                        <p class="text-sm bangla">বিভিন্ন অভিযোগের প্রেক্ষিতে নির্বাচন কমিশন ও সুপ্রিম কোর্টের নথি পর্যালোচনা।</p>
+                                    </div>
+                                    <div class="p-4 bg-primary-50 rounded-lg border-l-4 border-primary-500">
+                                        <h4 class="font-bold bangla mb-1">সহিংসতার অভিযোগ ও জিডি নথি</h4>
+                                        <p class="text-sm bangla">২০১৩-২০১৮ সময়কালে রিপোর্টকৃত ঘটনাসমূহের থানাভিত্তিক তথ্য উপস্থাপন।</p>
+                                    </div>
+                                    <div class="p-4 bg-accent-50 rounded-lg border-l-4 border-accent-500">
+                                        <h4 class="font-bold bangla mb-1">মিডিয়া কভারেজ বিশ্লেষণ</h4>
+                                        <p class="text-sm bangla">প্রিন্ট ও ইলেক্ট্রনিক মিডিয়ায় প্রকাশিত প্রতিবেদনের তুলনামূলক পর্যালোচনা।</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Allegation Listing Section -->
+        <section id="allegations" class="py-16 px-4 bg-white">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 bangla text-dark-900">উল্লেখযোগ্য <span class="text-primary-600">অভিযোগ</span> সমূহ</h2>
+                    <p class="text-lg text-dark-600 max-w-3xl mx-auto bangla">
+                        বিএনপি সম্পর্কিত বিভিন্ন সময়ে উত্থাপিত অভিযোগসমূহের তালিকা। প্রতিটি অভিযোগের স্বপক্ষে ও বিপক্ষে প্রামাণিক দলিল উপস্থাপন করা হয়েছে।
+                    </p>
+                </div>
+                
+                <!-- Category Filter -->
+                <div class="flex flex-wrap justify-center gap-2 mb-10">
+                    <button class="btn btn-sm md:btn-md btn-active btn-primary bangla">সকল</button>
+                    <button class="btn btn-sm md:btn-md btn-outline btn-primary bangla">রাজনৈতিক</button>
+                    <button class="btn btn-sm md:btn-md btn-outline btn-secondary bangla">আইনগত</button>
+                    <button class="btn btn-sm md:btn-md btn-outline btn-accent bangla">ঐতিহাসিক</button>
+                    <button class="btn btn-sm md:btn-md btn-outline btn-primary bangla">মিডিয়া</button>
+                </div>
+                
+                <!-- Allegation Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="card text-white bg-base-100 shadow-lg card-hover animate-slide-up">
+                        <div class="card-body">
+                            <div class="flex justify-between items-start mb-3">
+                                <span class="badge badge-primary badge-lg bangla text-white">রাজনৈতিক</span>
+                                <span class="text-sm text-dark-500">২০১৮</span>
+                            </div>
+                            <h3 class="card-title text-xl bangla mb-3">নির্বাচন বয়কট ও সহিংসতার অভিযোগ</h3>
+                            <p class="text-dark-600 mb-5 bangla">২০১৮ সালের জাতীয় সংসদ নির্বাচন বর্জনের সিদ্ধান্ত ও এর ফলে সৃষ্ট পরিস্থিতি সম্পর্কিত বিভিন্ন অভিযোগের দলিলভিত্তিক পর্যালোচনা।</p>
+                            <div class="card-actions">
+                                <button class="btn btn-primary btn-block bangla gap-2 text-white" onclick="openAllegationModal(1)">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                    </svg>
+                                    সম্পূর্ণ প্রমাণ দেখুন
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="card text-white bg-base-100 shadow-lg card-hover animate-slide-up" style="animation-delay: 0.1s;">
+                        <div class="card-body">
+                            <div class="flex justify-between items-start mb-3">
+                                <span class="badge badge-secondary badge-lg bangla text-white">আইনগত</span>
+                                <span class="text-sm text-dark-500">২০১৪-বর্তমান</span>
+                            </div>
+                            <h3 class="card-title text-xl bangla mb-3">মামলা ও আদালতের রায় সংক্রান্ত</h3>
+                            <p class="text-dark-600 mb-5 bangla">বিএনপি নেতা-কর্মীদের বিরুদ্ধে দায়েরকৃত বিভিন্ন মামলা ও আদালতের রায় সম্পর্কিত তথ্য উপস্থাপন।</p>
+                            <div class="card-actions">
+                                <button class="btn btn-primary btn-block bangla gap-2 text-white" onclick="openAllegationModal(2)">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                    </svg>
+                                    সম্পূর্ণ প্রমাণ দেখুন
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 3 -->
+                    <div class="card text-white bg-base-100 shadow-lg card-hover animate-slide-up" style="animation-delay: 0.2s;">
+                        <div class="card-body">
+                            <div class="flex justify-between items-start mb-3">
+                                <span class="badge badge-accent badge-lg bangla text-white">ঐতিহাসিক</span>
+                                <span class="text-sm text-dark-500">২০০১-২০০৬</span>
+                            </div>
+                            <h3 class="card-title text-xl bangla mb-3">চারদলীয় জোট সরকারের সময়কাল</h3>
+                            <p class="text-dark-600 mb-5 bangla">২০০১ থেকে ২০০৬ সাল পর্যন্ত বিএনপি নেতৃত্বাধীন চারদলীয় জোট সরকারের কার্যকাল সম্পর্কিত বিভিন্ন দাবি ও পাল্টা দাবির পর্যালোচনা।</p>
+                            <div class="card-actions">
+                                <button class="btn btn-primary btn-block bangla gap-2 text-white" onclick="openAllegationModal(3)">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                    </svg>
+                                    সম্পূর্ণ প্রমাণ দেখুন
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12">
+                    <a href="#allegations" class="btn btn-outline btn-primary btn-wide bangla">
+                        আরও অভিযোগ দেখুন
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Evidence Section -->
+        <section id="evidence" class="py-16 px-4 bg-gray-50">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 bangla text-dark-900">প্রমাণের <span class="text-secondary-600">ভাণ্ডার</span></h2>
+                    <p class="text-lg text-dark-600 max-w-3xl mx-auto bangla">
+                        বিভিন্ন ধরনের প্রমাণ উপস্থাপন: ছবি, নথি, ভিডিও, সংবাদ প্রতিবেদন এবং সরকারি দলিল।
+                    </p>
+                </div>
+                
+                <!-- Evidence Tabs -->
+                <div class="tabs tabs-lifted justify-center mb-10">
+                    <button class="tab tab-lg bangla font-medium tab-active text-white" onclick="switchEvidenceTab('documents')">নথি দলিল</button> 
+                    <button class="tab tab-lg bangla font-medium" onclick="switchEvidenceTab('photos')">ছবি</button> 
+                    <button class="tab tab-lg bangla font-medium" onclick="switchEvidenceTab('videos')">ভিডিও</button> 
+                    <button class="tab tab-lg bangla font-medium" onclick="switchEvidenceTab('articles')">প্রতিবেদন</button>
+                </div>
+                
+                <!-- Evidence Content (Documents Tab - Default) -->
+                <div id="evidence-content" class="animate-fade-in">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Evidence Card 1 -->
+                        <div class="card bg-white shadow-md card-hover">
+                            <figure class="px-6 pt-6">
+                                <div class="bg-secondary-100 w-full h-48 rounded-lg flex items-center justify-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-secondary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                    </svg>
+                                </div>
+                            </figure>
+                            <div class="card-body">
+                                <h3 class="card-title bangla">নির্বাচন কমিশনের নথি</h3>
+                                <p class="text-dark-600 bangla text-sm">২০১৮ সালের জাতীয় সংসদ নির্বাচন সম্পর্কিত নির্বাচন কমিশনের প্রকাশিত নথি।</p>
+                                <div class="card-actions justify-between items-center mt-4">
+                                    <span class="text-sm text-dark-500 bangla">প্রকাশ: ডিসেম্বর ২০১৮</span>
+                                    <button class="btn btn-secondary btn-sm bangla gap-1">
+                                        দেখুন
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Evidence Card 2 -->
+                        <div class="card bg-white shadow-md card-hover">
+                            <figure class="px-6 pt-6">
+                                <div class="bg-primary-100 w-full h-48 rounded-lg flex items-center justify-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                    </svg>
+                                </div>
+                            </figure>
+                            <div class="card-body">
+                                <h3 class="card-title bangla">সুপ্রিম কোর্টের রায়</h3>
+                                <p class="text-dark-600 bangla text-sm">বিভিন্ন সময়ে বিএনপি সংশ্লিষ্ট মামলায় সুপ্রিম কোর্টের গুরুত্বপূর্ণ রায় সংকলন।</p>
+                                <div class="card-actions justify-between items-center mt-4">
+                                    <span class="text-sm text-dark-500 bangla">সম্পাদনা: ২০২৩</span>
+                                    <button class="btn btn-secondary btn-sm bangla gap-1">
+                                        দেখুন
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Evidence Card 3 -->
+                        <div class="card bg-white shadow-md card-hover">
+                            <figure class="px-6 pt-6">
+                                <div class="bg-accent-100 w-full h-48 rounded-lg flex items-center justify-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                    </svg>
+                                </div>
+                            </figure>
+                            <div class="card-body">
+                                <h3 class="card-title bangla">পুলিশি নথি ও জিডি</h3>
+                                <p class="text-dark-600 bangla text-sm">বিভিন্ন ঘটনায় থানায় দায়েরকৃত জিডি ও পুলিশি তদন্ত রিপোর্টের সারসংক্ষেপ।</p>
+                                <div class="card-actions justify-between items-center mt-4">
+                                    <span class="text-sm text-dark-500 bangla">সংশ্লিষ্ট: ২০১৩-২০২২</span>
+                                    <button class="btn btn-secondary btn-sm bangla gap-1">
+                                        দেখুন
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Media Gallery Section -->
+        <section id="media" class="py-16 px-4 bg-white">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 bangla text-dark-900">মিডিয়া <span class="text-primary-600">গ্যালারি</span></h2>
+                    <p class="text-lg text-dark-600 max-w-3xl mx-auto bangla">
+                        ঐতিহাসিক ঘটনাবলীর ছবি, ভিডিও ক্লিপ এবং সংবাদপত্রের প্রচ্ছদ নমুনা।
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <!-- Media Item 1 -->
+                    <div class="card bg-base-100 image-full shadow-md card-hover" onclick="openMediaModal(1)">
+                        <figure>
+                            <div class="bg-primary-200 w-full h-48 rounded-lg"></div>
+                        </figure>
+                        <div class="card-body justify-end p-4">
+                            <h3 class="card-title text-white text-sm bangla">সংবাদ সম্মেলন</h3>
+                            <p class="text-white text-xs bangla">২০১৮, ঢাকা</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Media Item 2 -->
+                    <div class="card bg-base-100 image-full shadow-md card-hover" onclick="openMediaModal(2)">
+                        <figure>
+                            <div class="bg-secondary-200 w-full h-48 rounded-lg"></div>
+                        </figure>
+                        <div class="card-body justify-end p-4">
+                            <h3 class="card-title text-white text-sm bangla">নির্বাচনী প্রচারণা</h3>
+                            <p class="text-white text-xs bangla">২০০১, চট্টগ্রাম</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Media Item 3 -->
+                    <div class="card bg-base-100 image-full shadow-md card-hover" onclick="openMediaModal(3)">
+                        <figure>
+                            <div class="bg-accent-200 w-full h-48 rounded-lg"></div>
+                        </figure>
+                        <div class="card-body justify-end p-4">
+                            <h3 class="card-title text-white text-sm bangla">সাক্ষাৎকার</h3>
+                            <p class="text-white text-xs bangla">২০১৫, টিভি চ্যানেল</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Media Item 4 -->
+                    <div class="card bg-base-100 image-full shadow-md card-hover" onclick="openMediaModal(4)">
+                        <figure>
+                            <div class="bg-primary-300 w-full h-48 rounded-lg"></div>
+                        </figure>
+                        <div class="card-body justify-end p-4">
+                            <h3 class="card-title text-white text-sm bangla">সংবাদপত্র প্রচ্ছদ</h3>
+                            <p class="text-white text-xs bangla">২০০৬, দৈনিক</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-10">
+                    <button class="btn btn-outline btn-primary bangla" onclick="openMediaModal(0)">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+                        </svg>
+                        সকল মিডিয়া দেখুন
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reference Section -->
+        <section id="references" class="py-16 px-4 bg-gray-50">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 bangla text-dark-900">তথ্য <span class="text-secondary-600">সূত্র</span></h2>
+                    <p class="text-lg text-dark-600 max-w-3xl mx-auto bangla">
+                        এই প্লাটফর্মে ব্যবহৃত সকল তথ্যের উৎস। প্রতিটি তথ্য যাচাইযোগ্য ও প্রামাণিক সূত্র থেকে সংগ্রহ করা হয়েছে।
+                    </p>
+                </div>
+                
+                <div class="overflow-x-auto">
+                    <table class="table table-zebra w-full">
+                        <thead>
+                            <tr class="bg-primary-50">
+                                <th class="bangla">নং</th>
+                                <th class="bangla">সূত্রের নাম</th>
+                                <th class="bangla">প্রকাশের তারিখ</th>
+                                <th class="bangla">ধরণ</th>
+                                <th class="bangla">লিংক</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>১</td>
+                                <td class="bangla">নির্বাচন কমিশন বাংলাদেশ - নির্বাচনী প্রতিবেদন ২০১৮</td>
+                                <td class="bangla">ডিসেম্বর ২০১৮</td>
+                                <td><span class="badge badge-secondary badge-sm bangla">সরকারি নথি</span></td>
+                                <td>
+                                    <button class="btn btn-ghost btn-xs">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr class="text-white">
+                                <td>২</td>
+                                <td class="bangla">বাংলাদেশ সুপ্রিম কোর্ট - রায় ডাটাবেজ</td>
+                                <td class="bangla">২০২৩ (সম্পাদিত)</td>
+                                <td><span class="badge badge-secondary badge-sm bangla">আদালত নথি</span></td>
+                                <td>
+                                    <button class="btn btn-ghost btn-xs">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>৩</td>
+                                <td class="bangla">দৈনিক প্রথম আলো - সংবাদ আর্কাইভ</td>
+                                <td class="bangla">২০০১-২০২৩</td>
+                                <td><span class="badge badge-primary badge-sm bangla">সংবাদপত্র</span></td>
+                                <td>
+                                    <button class="btn btn-ghost btn-xs">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr class="text-white">
+                                <td>৪</td>
+                                <td class="bangla">বাংলাদেশ পুলিশ - বার্ষিক প্রতিবেদন</td>
+                                <td class="bangla">২০১৫-২০২২</td>
+                                <td><span class="badge badge-secondary badge-sm bangla">সরকারি নথি</span></td>
+                                <td>
+                                    <button class="btn btn-ghost btn-xs">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>৫</td>
+                                <td class="bangla">জাতীয় সংসদ লাইব্রেরি - পার্লামেন্টারি নথি</td>
+                                <td class="bangla">১৯৯১-২০০৬</td>
+                                <td><span class="badge badge-secondary badge-sm bangla">আর্কাইভ</span></td>
+                                <td>
+                                    <button class="btn btn-ghost btn-xs">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                        </svg>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="mt-8 text-center">
+                    <p class="text-dark-600 bangla text-sm">
+                        সকল সূত্র পাবলিক ডোমেইন বা সাংবাদিকতা ও গবেষণার উদ্দেশ্যে বৈধভাবে সংগৃহীত। কোনো সূত্র পরিবর্তিত বা সম্পাদনা করা হয়নি।
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Disclaimer Section -->
+        <section class="py-12 px-4 bg-white border-t">
+            <div class="max-w-4xl mx-auto">
+                <div class="card bg-gray-200 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="card-title bangla text-center text-xl text-dark-800 mb-4">গুরুত্বপূর্ণ ঘোষণা</h3>
+                        <div class="space-y-4 text-dark-600 bangla text-justify">
+                            <p>
+                                এই প্লাটফর্মের উদ্দেশ্য বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) সম্পর্কিত বিভিন্ন অভিযোগের স্বপক্ষে ও বিপক্ষে প্রামাণিক দলিল উপস্থাপন করা। 
+                                আমাদের লক্ষ্য কোনো রাজনৈতিক দল বা ব্যক্তির পক্ষ বা বিপক্ষে অবস্থান নেয়া নয়, বরং ঘটনার সত্যতা যাচাইয়ের জন্য উপযুক্ত তথ্য সরবরাহ করা।
+                            </p>
+                            <p>
+                                এই ওয়েবসাইটে প্রদত্ত সকল তথ্য প্রকাশিত ও প্রকাশযোগ্য উৎস থেকে সংগৃহীত। তথ্যের নির্ভুলতা নিশ্চিত করার জন্য সর্বোচ্চ প্রচেষ্টা করা হয়েছে, 
+                                তবে যেকোনো তথ্যের সঠিকতা ব্যবহারকারীর নিজ দায়িত্বে যাচাই করা উচিত।
+                            </p>
+                            <p class="font-medium text-dark-800">
+                                এই প্লাটফর্ম কোনো রাজনৈতিক দল, সংগঠন বা সরকারি সংস্থার সাথে সংশ্লিষ্ট নয়। এটি একটি স্বাধীন তথ্য-উপস্থাপন প্লাটফর্ম যার মূল লক্ষ্য সঠিক তথ্য সরবরাহ।
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer bg-dark-900 text-white p-10">
+            <div class="max-w-7xl mx-auto w-full">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div>
+                        <div class="flex items-center gap-2 mb-4">
+                            <div class="w-10 h-10 rounded-full bg-primary-500 flex items-center justify-center">
+                                <span class="text-white font-bold text-xl">স</span>
+                            </div>
+                            <span class="text-xl font-bold bangla">তথ্যের আলোয় সত্য</span>
+                        </div>
+                        <p class="bangla text-gray-300">
+                            দলিলভিত্তিক তথ্য উপস্থাপনের মাধ্যমে রাজনৈতিক বক্তব্যের সত্যতা যাচাইয়ের প্লাটফর্ম। 
+                            আমাদের লক্ষ্য প্রামাণিক তথ্যের আলোকে জনসচেতনতা বৃদ্ধি করা।
+                        </p>
+                    </div> 
+                    
+                    <div>
+                        <h4 class="footer-title bangla text-gray-300">দ্রুত লিংক</h4> 
+                        <a href="#home" class="link link-hover bangla">হোম</a> 
+                        <a href="#allegations" class="link link-hover bangla">অভিযোগসমূহ</a> 
+                        <a href="#evidence" class="link link-hover bangla">প্রমাণ ভাণ্ডার</a> 
+                        <a href="#references" class="link link-hover bangla">তথ্যসূত্র</a>
+                    </div> 
+                    
+                    <div>
+                        <h4 class="footer-title bangla text-gray-300">যোগাযোগ</h4> 
+                        <p class="bangla text-gray-300 mb-2">তথ্য সঠিকতা যাচাই বা সংশোধনীর জন্য:</p>
+                        <a class="link link-hover bangla">info@datherayaloysatya.bd</a>
+                        <div class="flex gap-4 mt-4">
+                            <button class="btn btn-ghost btn-circle">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
+                                    <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
+                                </svg>
+                            </button>
+                            <button class="btn btn-ghost btn-circle">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                                    <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="divider my-6"></div>
+                
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="bangla text-gray-400">© ২০২৩ তথ্যের আলোয় সত্য। সর্বস্বত্ব সংরক্ষিত।</p>
+                    <p class="bangla text-gray-400 mt-2 md:mt-0">এই সাইটের তথ্য নিয়মিত হালনাগাদ করা হয়।</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Allegation Detail Modal -->
+    <dialog id="allegation-modal" class="modal">
+        <div class="modal-box max-w-5xl max-h-[90vh] overflow-y-auto">
+            <form method="dialog">
+                <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+            </form>
+            <h3 id="modal-title" class="font-bold text-2xl mb-6 bangla text-primary-700"></h3>
+            
+            <div class="space-y-6">
+                <!-- Allegation Description -->
+                <div>
+                    <h4 class="text-lg font-bold mb-3 bangla text-dark-800">অভিযোগের বিবরণ</h4>
+                    <p id="modal-description" class="bangla text-dark-600"></p>
+                </div>
+                
+                <!-- Timeline -->
+                <div>
+                    <h4 class="text-lg font-bold mb-3 bangla text-dark-800">সময়কাল</h4>
+                    <div class="timeline">
+                        <div id="modal-timeline" class="space-y-4">
+                            <!-- Timeline items will be added here by JS -->
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Evidence -->
+                <div>
+                    <h4 class="text-lg font-bold mb-3 bangla text-dark-800">প্রমাণ</h4>
+                    <div id="modal-evidence" class="space-y-4">
+                        <!-- Evidence items will be added here by JS -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-action">
+                <form method="dialog">
+                    <button class="btn bangla">বন্ধ করুন</button>
+                </form>
+            </div>
+        </div>
+        <form method="dialog" class="modal-backdrop">
+            <button>close</button>
+        </form>
+    </dialog>
+
+    <!-- Media Modal -->
+    <dialog id="media-modal" class="modal">
+        <div class="modal-box max-w-4xl">
+            <form method="dialog">
+                <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+            </form>
+            <h3 class="font-bold text-xl mb-4 bangla">মিডিয়া দেখুন</h3>
+            
+            <div class="flex flex-col items-center">
+                <div class="bg-gray-200 w-full h-64 md:h-80 rounded-lg mb-4 flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                </div>
+                <p class="bangla text-dark-600 text-center">এই বিভাগটি সম্প্রসারণের কাজ চলছে। শীঘ্রই সম্পূর্ণ মিডিয়া গ্যালারি উপলব্ধ হবে।</p>
+            </div>
+            
+            <div class="modal-action">
+                <form method="dialog">
+                    <button class="btn bangla">বন্ধ করুন</button>
+                </form>
+            </div>
+        </div>
+        <form method="dialog" class="modal-backdrop">
+            <button>close</button>
+        </form>
+    </dialog>
+
+    <!-- JavaScript for Interactive Features -->
+    <script>
+        // Open allegation modal with specific data
+        function openAllegationModal(allegationId) {
+            const modal = document.getElementById('allegation-modal');
+            const title = document.getElementById('modal-title');
+            const description = document.getElementById('modal-description');
+            const timeline = document.getElementById('modal-timeline');
+            const evidence = document.getElementById('modal-evidence');
+            
+            // Mock data for allegations
+            const allegations = {
+                1: {
+                    title: "নির্বাচন বয়কট ও সহিংসতার অভিযোগ",
+                    description: "২০১৮ সালের জাতীয় সংসদ নির্বাচন বর্জনের সিদ্ধান্ত ও এর ফলে সৃষ্ট পরিস্থিতি সম্পর্কিত বিভিন্ন অভিযোগের দলিলভিত্তিক পর্যালোচনা। নির্বাচন কমিশনের রেকর্ড, মিডিয়া কভারেজ এবং থানায় দায়েরকৃত অভিযোগের নথি পর্যালোচনা করে দেখা যায় বিভিন্ন প্রতিবেদনের মধ্যে পার্থক্য রয়েছে।",
+                    timeline: [
+                        {date: "ডিসেম্বর ২০১৭", event: "বিএনপি নির্বাচন বয়কটের ঘোষণা দেয়"},
+                        {date: "জানুয়ারি-জুলাই ২০১৮", event: "বিভিন্ন স্থানে নির্বাচনী সহিংসতার খবর"},
+                        {date: "ডিসেম্বর ২০১৮", event: "নির্বাচন অনুষ্ঠিত হয়, বিএনপি অংশগ্রহণ করেনি"},
+                        {date: "জানুয়ারি ২০১৯", event: "নির্বাচন কমিশন চূড়ান্ত রিপোর্ট প্রকাশ করে"}
+                    ],
+                    evidence: [
+                        {type: "নথি", title: "নির্বাচন কমিশনের চূড়ান্ত প্রতিবেদন", desc: "২০১৮ সালের নির্বাচন সম্পর্কিত ১৫০ পৃষ্ঠার প্রতিবেদন"},
+                        {type: "সংবাদ", title: "দৈনিক প্রথম আলো", desc: "২৮ ডিসেম্বর ২০১৮ এর প্রচ্ছদ সংবাদ"},
+                        {type: "ভিডিও", title: "বিএনপির সংবাদ সম্মেলন", desc: "নির্বাচন বয়কটের কারণ ব্যাখ্যা"},
+                        {type: "নথি", title: "পুলিশের জিডি নথি", desc: "নির্বাচনী সহিংসতা সম্পর্কিত ২৪টি থানার জিডি"}
+                    ]
+                },
+                2: {
+                    title: "মামলা ও আদালতের রায় সংক্রান্ত",
+                    description: "বিএনপি নেতা-কর্মীদের বিরুদ্ধে দায়েরকৃত বিভিন্ন মামলা ও আদালতের রায় সম্পর্কিত তথ্য উপস্থাপন। ২০১৪ থেকে ২০২৩ সাল পর্যন্ত বিভিন্ন মামলার ধরণ, অবস্থা এবং রায়ের সারসংক্ষেপ এখানে উপস্থাপন করা হয়েছে।",
+                    timeline: [
+                        {date: "২০১৪-২০১৬", event: "বিভিন্ন নেতাকর্মীর বিরুদ্ধে মামলা দায়ের"},
+                        {date: "২০১৭-২০১৯", event: "কিছু মামলার শুনানি ও আদালতের রায়"},
+                        {date: "২০২০-২০২২", event: "উচ্চ আদালতে আপিল ও রিভিউ পিটিশন"},
+                        {date: "২০২৩", event: "বিভিন্ন মামলার বর্তমান অবস্থা"}
+                    ],
+                    evidence: [
+                        {type: "নথি", title: "সুপ্রিম কোর্ট রায় ডাটাবেজ", desc: "বিভিন্ন মামলার রায়ের ডিজিটাল সংস্করণ"},
+                        {type: "সংবাদ", title: "দৈনিক ইত্তেফাক", desc: "আদালতের রায় সংক্রান্ত প্রতিবেদন"},
+                        {type: "নথি", title: "আইন মন্ত্রণালয়ের তথ্য", desc: "মামলা সংক্রান্ত পরিসংখ্যান"},
+                        {type: "ভিডিও", title: "আদালতের বাইরে সাক্ষাৎকার", desc: "আইনজীবীদের বক্তব্য"}
+                    ]
+                },
+                3: {
+                    title: "চারদলীয় জোট সরকারের সময়কাল",
+                    description: "২০০১ থেকে ২০০৬ সাল পর্যন্ত বিএনপি নেতৃত্বাধীন চারদলীয় জোট সরকারের কার্যকাল সম্পর্কিত বিভিন্ন দাবি ও পাল্টা দাবির পর্যালোচনা। অর্থনৈতিক সূচক, উন্নয়ন প্রকল্প, এবং রাজনৈতিক ঘটনাবলী সম্পর্কিত তথ্য উপস্থাপন।",
+                    timeline: [
+                        {date: "অক্টোবর ২০০১", event: "চারদলীয় জোট সরকার গঠন"},
+                        {date: "২০০২-২০০৫", event: "বিভিন্ন উন্নয়ন প্রকল্প বাস্তবায়ন"},
+                        {date: "২০০৬", event: "সরকারের মেয়াদ শেষ, তত্ত্বাবধায়ক সরকার"},
+                        {date: "২০০৭-বর্তমান", event: "এই সময়কালের মূল্যায়ন ও বিশ্লেষণ"}
+                    ],
+                    evidence: [
+                        {type: "নথি", title: "পরিকল্পনা কমিশন প্রতিবেদন", desc: "২০০১-২০০৬ অর্থনৈতিক প্রবৃদ্ধি রিপোর্ট"},
+                        {type: "সংবাদ", title: "দৈনিক জনকণ্ঠ আর্কাইভ", desc: "সরকারের কার্যক্রম সম্পর্কিত প্রতিবেদন"},
+                        {type: "নথি", title: "বাংলাদেশ ব্যাংক রিপোর্ট", desc: "মুদ্রানীতি ও অর্থনৈতিক সূচক"},
+                        {type: "ভিডিও", title: "সংসদীয় কার্যক্রম", desc: "সংসদে বাজেট বক্তৃতার অংশবিশেষ"}
+                    ]
+                }
+            };
+            
+            const allegation = allegations[allegationId];
+            
+            if (allegation) {
+                title.textContent = allegation.title;
+                description.textContent = allegation.description;
+                
+                // Populate timeline
+                timeline.innerHTML = '';
+                allegation.timeline.forEach(item => {
+                    timeline.innerHTML += `
+                        <div class="flex items-start">
+                            <div class="bg-primary-100 text-primary-800 px-3 py-1 rounded-md min-w-32 text-center bangla">${item.date}</div>
+                            <div class="ml-4 pt-1 bangla">${item.event}</div>
+                        </div>
+                    `;
+                });
+                
+                // Populate evidence
+                evidence.innerHTML = '';
+                allegation.evidence.forEach(item => {
+                    let badgeColor = 'badge-primary';
+                    if (item.type === 'নথি') badgeColor = 'badge-secondary';
+                    if (item.type === 'ভিডিও') badgeColor = 'badge-accent';
+                    
+                    evidence.innerHTML += `
+                        <div class="p-4 bg-gray-50 rounded-lg border">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <span class="badge ${badgeColor} badge-sm bangla mb-2">${item.type}</span>
+                                    <h5 class="font-bold bangla">${item.title}</h5>
+                                    <p class="text-sm bangla text-dark-600">${item.desc}</p>
+                                </div>
+                                <button class="btn btn-ghost btn-xs">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                });
+                
+                modal.showModal();
+            }
+        }
+        
+        // Switch evidence tabs
+        function switchEvidenceTab(tabName) {
+            const content = document.getElementById('evidence-content');
+            const tabs = document.querySelectorAll('.tab');
+            
+            // Update active tab
+            tabs.forEach(tab => {
+                tab.classList.remove('tab-active', 'text-white');
+            });
+            event.target.classList.add('tab-active', 'text-white');
+            
+            // Update content based on tab
+            let newContent = '';
+            
+            if (tabName === 'documents') {
+                newContent = `
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="card bg-white shadow-md card-hover">
+                            <figure class="px-6 pt-6">
+                                <div class="bg-secondary-100 w-full h-48 rounded-lg flex items-center justify-center">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-secondary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                    </svg>
+                                </div>
+                            </figure>
+                            <div class="card-body">
+                                <h3 class="card-title bangla">নির্বাচন কমিশনের নথি</h3>
+                                <p class="text-dark-600 bangla text-sm">২০১৮ সালের জাতীয় সংসদ নির্বাচন সম্পর্কিত নির্বাচন কমিশনের প্রকাশিত নথি।</p>
+                                <div class="card-actions justify-between items-center mt-4">
+                                    <span class="text-sm text-dark-500 bangla">প্রকাশ: ডিসেম্বর ২০১৮</span>
+                                    <button class="btn btn-secondary btn-sm bangla gap-1 text-white">দেখুন</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Additional cards would go here -->
+                    </div>
+                `;
+            } else if (tabName === 'photos') {
+                newContent = `
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="bg-primary-100 h-48 rounded-lg flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div class="bg-secondary-100 h-48 rounded-lg flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-secondary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div class="bg-accent-100 h-48 rounded-lg flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="text-center mt-6 bangla text-dark-600">ছবির গ্যালারি সম্প্রসারণের কাজ চলছে। শীঘ্রই আরও ছবি যোগ করা হবে।</p>
+                `;
+            } else if (tabName === 'videos') {
+                newContent = `
+                    <div class="flex flex-col items-center">
+                        <div class="bg-gray-200 w-full h-64 rounded-lg mb-4 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <p class="bangla text-dark-600 text-center">ভিডিও বিভাগটি সম্প্রসারণের কাজ চলছে। শীঘ্রই প্রাসঙ্গিক ভিডিও কন্টেন্ট যোগ করা হবে।</p>
+                    </div>
+                `;
+            } else if (tabName === 'articles') {
+                newContent = `
+                    <div class="space-y-6">
+                        <div class="p-4 bg-white border rounded-lg">
+                            <h4 class="font-bold bangla mb-2">২০১৮ সালের নির্বাচন: বিভিন্ন দৃষ্টিকোণ</h4>
+                            <p class="text-sm bangla text-dark-600 mb-3">বিভিন্ন পত্রিকায় প্রকাশিত নির্বাচন সম্পর্কিত প্রতিবেদনের তুলনামূলক বিশ্লেষণ।</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-dark-500 bangla">সূত্র: ৫টি জাতীয় দৈনিক</span>
+                                <button class="btn btn-ghost btn-xs bangla">পড়ুন</button>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-white border rounded-lg">
+                            <h4 class="font-bold bangla mb-2">রাজনৈতিক মামলা: সাংবাদিকদের দৃষ্টিভঙ্গি</h4>
+                            <p class="text-sm bangla text-dark-600 mb-3">বিভিন্ন সময়ে প্রকাশিত রাজনৈতিক মামলা সংক্রান্ত গভীর প্রতিবেদন।</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-dark-500 bangla">সূত্র: সাংবাদিক সমিতি রিপোর্ট</span>
+                                <button class="btn btn-ghost btn-xs bangla">পড়ুন</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            
+            // Add fade-in animation
+            content.style.opacity = '0';
+            setTimeout(() => {
+                content.innerHTML = newContent;
+                content.style.opacity = '1';
+            }, 150);
+        }
+        
+        // Open media modal
+        function openMediaModal(mediaId) {
+            const modal = document.getElementById('media-modal');
+            modal.showModal();
+        }
+        
+        // Initialize animations on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add animation to cards when they come into view
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-slide-up');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe cards for animation
+            document.querySelectorAll('.card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
